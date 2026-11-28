@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for practicing GitHub teamwork and branching.
+This repository is for practicing GitHub teamwork, branching, and resolving merge conflicts.
 
 ## Members
 
