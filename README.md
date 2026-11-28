@@ -8,7 +8,7 @@ This repository is for practicing GitHub teamwork and branching.
 
 | Name | Role | GitHub Username |
 |---|---|---|
-| Le Andrei Teogangco | Student | [@labteogangco30@src.pshs.edu.ph](https://github.com/labteogangco30@src.pshs.edu/ph) |
+| Le Andrei Teogangco | Student | [@labteogangco30-spec](https://github.com/labteogangco30-spec) |
 
 ## Contact
 
