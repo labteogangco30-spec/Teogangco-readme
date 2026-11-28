@@ -10,6 +10,13 @@ This repository is for practicing GitHub teamwork, branching, and resolving merg
 |---|---|---|
 | Le Andrei Teogangco | Student | [@labteogangco30-spec](https://github.com/labteogangco30-spec) |
 
+## Meeting Schedule
+
+| Day | Time |
+|---|---|
+| Monday | 4:00 PM |
+| Wednesday | 4:00 PM |
+
 ## Contact
 
 Ask me questions through the Issues tab.
