@@ -4,6 +4,13 @@
 
 This repository is for my branching and merge conflict activity.
 
+## Members
+
+| Name | Role | GitHub Username |
+|---|---|---|
+| Le Andrei Teogangco | Student | [@labteogangco30@src.pshs.edu.ph](https://github.com/labteogangco30@src.pshs.edu/ph) |
+
 ## Contact
 
 Ask me questions through the Issues tab.# Teogangco-readme
+
