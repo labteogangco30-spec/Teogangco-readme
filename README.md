@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for my branching and merge conflict activity.
+This repository is for learning GitHub and resolving merge conflicts.
 
 ## Members
 
