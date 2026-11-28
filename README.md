@@ -10,6 +10,12 @@ This repository is for practicing GitHub teamwork, branching, and resolving merg
 |---|---|---|
 | Le Andrei Teogangco | Student | [@labteogangco30-spec](https://github.com/labteogangco30-spec) |
 
+## Tools We Use
+
+- GitHub
+- Git
+- Visual Studio Code
+
 ## Contact
 
 Ask me questions through the Issues tab.
