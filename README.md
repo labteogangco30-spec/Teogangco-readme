@@ -1,5 +1,14 @@
 # Teogangco
 
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Learning Goals](#learning-goals)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+
 ## About
 
 This repository is for practicing GitHub teamwork, branching, and resolving merge conflicts.
@@ -9,6 +18,12 @@ This repository is for practicing GitHub teamwork, branching, and resolving merg
 | Name | Role | GitHub Username |
 |---|---|---|
 | Le Andrei Teogangco | Student | [@labteogangco30-spec](https://github.com/labteogangco30-spec) |
+
+## Learning Goals
+
+- Learn how to use **branches** in GitHub.
+- Practice creating and merging pull requests.
+- Learn how to identify and resolve merge conflicts.
 
 
 ## Tools We Use
