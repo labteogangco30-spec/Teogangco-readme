@@ -1,5 +1,14 @@
 # Teogangco
 
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Learning Goals](#learning-goals)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+
 ## About
 
 This repository is for practicing GitHub teamwork, branching, and resolving merge conflicts.
